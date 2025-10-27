@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music CD's</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/script.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Music CDs</h1>
+    </header>
+    <main>
+        <form id="frmMusicCds">
+            <div>
+                <label for="txtAuthor">Author</label>
+                <input type="text" id="txtAuthor" required>
+            </div>
+            <div>
+                <label for="txtTitle">Title</label>
+                <input type="text" id="txtTitle" required>
+            </div>
+            <div>
+                <label for="txtYear">Year</label>
+                <input type="number" id="txtYear" required>
+            </div>
+            <input type="submit" value="Add">
+        </form>
+
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Author</th>
+                        <th>Title</th>
+                        <th>Year</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template id="cdRow">
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td><img src="img/trash.png" alt="Delete CD" class="delete"></td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+
+</html>

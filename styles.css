@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  > header {
+    background-color: rgb(30, 30, 169);
+    color: white;
+
+    > h1 {
+      padding: 1rem;
+    }
+  }
+
+  main {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    > input {
+      align-self: start;
+      padding: 0.5rem 1rem;
+    }
+    > div {
+      display: grid;
+      grid-template-columns: 1fr 5fr;
+
+      &:last-of-type {
+        > input {
+          max-width: 8rem;
+          justify-self: end;
+        }
+      }
+    }
+  }
+
+  table {
+    width: 100%;
+    text-align: left;
+    border: thin solid black;
+
+    th {
+      background-color: rgb(30, 30, 169);
+      color: white;
+      padding: 0.25rem 0.5rem;
+    }
+  }
+}
